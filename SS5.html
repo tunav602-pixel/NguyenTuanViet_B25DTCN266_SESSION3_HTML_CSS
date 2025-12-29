@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name = "viewport" content="width-device-width, initial-scale=1.0">
+        <title>Form đăng ký nhóm kín</title>
+    </head>
+    <body>
+        <form method="get" action ="SS6.html">
+            <table>
+                <div>
+                <tr>
+                    <td><label for="name">Họ và tên:</label></td>
+                    <td><input type="text" id="name" name="name"></td>
+                </tr>
+                </div>
+                <br>
+                <div>
+                <tr>
+                    <td><label for="birthday">Ngày sinh:</label></td>
+                    <td><input type="date" id="birthday" name="birthday"></td>
+                </tr>
+                </div>
+                <br>
+                <div>
+                    <tr>
+                        <td><label for="gender">Giới tính:</label></td>
+                        <td><input type="radio" name="gender" value="Male"/> Nam
+                            <input type="radio" name="gender" value="Female"/> Nữ
+                        </td>
+                    </tr>
+                </div>
+                <br>
+                <div>
+                <tr>
+                    <td><label for="phoneNumber">Số điện thoại:</label></td>
+                    <td><input type="text" id="phoneNumber" name="phoneNumber">
+                </tr>
+                <div>
+                <tr>
+                    <td><label for="mail">Email:</label></td>
+                    <td><input type="email" id="mail" name="mail">
+                </tr>
+                </div>
+                <div>
+                <tr>
+                    <td><label for="address">Số điện thoại:</label></td>
+                    <td><textarea cols="20" rows="3" id="address" name="address" value="address"></textarea></td>
+                </tr>
+                </div>
+                <div>
+                <tr>
+                    <td><label for="role">Vai trò trong nhóm:</label></td>
+                    <td><select value="Thành viên">
+                        <option value="Thành viên">Thành viên</option>
+                        </select>
+                        </td>
+                </tr>
+                </div>
+                <br>
+                <div>
+                    <tr>
+                        <td><label for="hobby">Sở thích</label></td>
+                        <td><input type="text" id="hobby" name="hobby"></td>
+                    </tr>
+                </div>
+                <br>
+                <div>
+                    <tr>
+                        <td><label for="skill">Kỹ năng</label></td>
+                        <td><texarea cols="20" rows="3"></texarea></td>
+                    </tr>
+                </div>
+                <br>
+                <div>
+                    <tr>
+                        <td><label for="freeTime">Thời gian rảnh</label></td>
+                        <td><input type ="checkbox" id="freeTime" name="freeTime" value="morning">
+                            <label for="freeTime">Sáng</label>
+                            <input type ="checkbox" id="freeTime" name="freeTime" value="afternoon">
+                            <label for="freeTime">Chiều</label>
+                            <input type ="checkbox" id="freeTime" name="freeTime" value="evening">
+                            <label for="freeTime">Tối</label>
+                    </tr>
+                </div>
+                <br>
+                <div>
+                    <tr>
+                        <td><label for="reason">Lý do tham gia nhóm:</label></td>
+                        <td><textarea cols="20" rows="3"></textarea></td>
+                    </tr>
+                </div>
+                <br>
+                <div>
+                    <tr>
+                        <td><label for="color">Màu yêu thích</label></td>
+                        <td><input type="color" id="color" name="color"></td>
+                    </tr>
+                </div>
+                <br>
+                <div>
+                    <tr>
+                        <td><label for="signUp">Đăng kí nhận bản tin</label></td>
+                        <td><input type="checkbox" id="signUp" name="signUp" value="Có"></td>
+                    </tr>
+                </div>
+                <br>
+                <div>
+                    <tr>
+                        <td><label for="saveInformation">Nhận thông báo qua email:</label></td>
+                        <td><input type="radio" id="saveInformation" name="saveInformation" value="email">Email
+                            <input type="radio" id="saveInformation" name="saveInformation" value="SMS">SMS</td>
+                    </tr>
+                </div>
+                <br>
+                <div>
+                    <tr>
+                        <td><input type="submit" value="Đăng ký thành viên">
+                    </tr>
+                </div>
+            </table>
+        </form>
+    </body>
+</html>

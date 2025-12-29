@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charser ="UTF-8">
+        <meta name ="viewport" content="width-device-width, initial-scale=1.0">
+        <title>Form thông tin</title>
+    </head>
+    <body>
+    <form method="post" action="SS4.html">
+        <table>
+        <tr>
+        <td><label for ="name">Họ và tên:</label></td>
+        <td><input type ="text" id="name" name="name" placeholder="Nhập tên của bạn"></td>
+        </tr>
+        <br>
+        <tr>
+        <td><label for ="email">Email:</label></td>
+        <td><input type="email" id="email" name="email" placeholder="abc&#64;gmail&#46;com"></td>
+        </tr>
+        <br>
+        <tr>
+        <td><label for="date">Ngày sinh:</label></td>
+        <td><input type="date" id="date" name="date"></td>
+        </tr>
+        <br>
+        <tr>
+        <td><label for="gender">Giới tính:</label></td>
+        <td><label>Nam</label>
+        <input type ="radio" name="gender" value="Nam">
+        <label>Nữ</label>
+        <input type ="radio" name="gender" value="Nữ"></td>
+        </tr>
+        <br>
+        <tr>
+        <td><label for="phone">Số điện thoại:</label></td>
+        <td><input
+              type ="tel"
+              pattern ="[0-9]{3}-[0-9]{2}-[0-9]{3}"
+              id="phone"
+              name="phone"
+              placeholder="enter your telephone"
+        ></td>
+        </tr>
+        <br>
+        <tr>
+        <td><label for="major">Chuyên ngành:</label></td>
+        <td><input type="text" id="major" name="major" placeholder="CNTT-CLC"></td>
+        </tr>
+        <br>
+        <tr>
+        <td><label for="year of enrollment">Năm nhập học:</label></td>
+        <td><input type ="text" id="year of enrollment" name ="year of enrollment" placeholder="2025"></td>
+        </tr>
+        <br>
+        <tr>
+        <td><label for="GPA">Điểm GPA:</label></td>
+        <td><input type="text" id="GPA" name="GPA" placeholder="3&#46;82"></td>
+        </tr>
+        <br>
+        <tr>
+        <td><label for="address">Địa chỉ:</label></td>
+        <td><textarea cols="20" rows="2" id="address" name="address" placeholder="xã A - huyện B - tỉnh C"></textarea></td>
+        </tr>
+        <br>
+        <tr>
+        <td><label for="class">Lớp học:</label></td>
+        <td><select id="class" name ="class">
+            <option value ="Lớp 1">Lớp 1</option>
+            <option value ="Lớp 1">Lớp 2</option>
+            <option value ="Lớp 1">Lớp 3</option>
+            <option value ="Lớp 1">Lớp 4</option>
+            <option value ="Lớp 1">Lớp 5</option>
+            <option value ="Lớp 1">Lớp 6</option>
+            <option value ="Lớp 1">Lớp 7</option>
+            <option value ="Lớp 1">Lớp 8</option>
+            <option value ="Lớp 1">Lớp 9</option>
+            <option value ="Lớp 1">Lớp 10</option>
+            <option value ="Lớp 1">Lớp 11</option>
+            <option value ="Lớp 1">Lớp 12</option>
+        </select></td>
+        </tr>
+        <br>
+        <tr>
+        <td><label for="datetime">Ngày đăng kí học</label></td>
+        <td><input type ="datetime-local" id="datetime" name="datetime"></td>
+        </tr>
+        <br>
+        <tr>
+        <td><input type="button" value="Gửi thông tin"></table></td>
+        <td></td>
+        </tr>
+        </form>
+    </body>
+</html>
